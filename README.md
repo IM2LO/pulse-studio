@@ -19,3 +19,10 @@ Créer un dépôt `pulse-studio`, ajouter les fichiers de ce dossier à la racin
 - `app.js` : moteur Canvas, audio, timeline, templates, encodage.
 - `midi.js` : parser MIDI Standard Format 0/1 avec tempo map.
 - `mp4.js` : conteneur ISO BMFF pour flux AVC/AAC.
+
+## Version 0.2
+- Aperçu fixe, panneaux indépendants défilants, onglets sur mobile.
+- Liste MIDI à hauteur limitée ; décalage signé (négatif = avance).
+- Piano roll vertical adaptatif sans grille ni clavier.
+- Waveform HD continue, défilant sous une tête centrale, bords fondus et zoom réglable.
+- Dans les rendus, seuls le titre et l’artiste apparaissent.
